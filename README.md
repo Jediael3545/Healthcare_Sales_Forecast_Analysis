@@ -239,7 +239,7 @@ The work highlights the importance of using statistical evidence, evaluating pre
 # Project Visualisations
 
 ## 1. Executive Dashboard
-![Executive Dashboard](executive_dashboard.png)
+![Executive Dashboard](./executive_dashboard.png)
 
 ## 2. Department Contribution Analysis
 ![Department Analysis](department_contribution_analysis.png)
