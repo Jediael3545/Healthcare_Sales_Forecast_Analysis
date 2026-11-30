@@ -226,3 +226,26 @@ The work highlights the importance of using statistical evidence, evaluating pre
 *Analysis Period: January 2024 – December 2025
 
 *Forecast Horizon: January 2026 – June 2026
+
+
+---
+
+# Project Visualisations
+
+## 1. Executive Dashboard
+![Executive Dashboard](executive_dashboard.png)
+
+## 2. Department Contribution Analysis
+![Department Analysis](department_contribution_analysis.png)
+
+## 3. Exploratory Data Analysis & Moving Averages
+![EDA and Moving Averages](eda-moving-averages.png)
+
+## 4. Forecasting Model Comparison
+![Forecast Model Comparison](future_model_forecast.png)
+
+## 5. Model Validation
+![Holdout Validation](holdout_validation.png)
+
+## 6. Future Revenue Forecast
+![Future Revenue Forecast](future_forecast.png)
