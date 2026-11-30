@@ -230,44 +230,32 @@ The work highlights the importance of using statistical evidence, evaluating pre
 
 ---
 
-# Project Visualisations
 
-## 1. Executive Dashboard
-![Executive Dashboard](
 ---
 
 # Project Visualisations
 
-## 1. Executive Dashboard
-![Executive Dashboard](./executive_dashboard.png)
+### 1. Executive Dashboard
 
-## 2. Department Contribution Analysis
-![Department Analysis](department_contribution_analysis.png)
+![Executive Dashboard](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/executive_dashboard.png?raw=true)
 
-## 3. Exploratory Data Analysis & Moving Averages
-![EDA and Moving Averages](eda-moving-averages.png)
+### 2. Department Contribution Analysis
 
-## 4. Forecasting Model Comparison
-![Forecast Model Comparison](future_model_forecast.png)
+![Department Analysis](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/department_contribution_analysis.png?raw=true)
 
-## 5. Model Validation
-![Holdout Validation](holdout_validation.png)
+### 3. Exploratory Data Analysis & Moving Averages
 
-## 6. Future Revenue Forecast
-![Future Revenue Forecast](future_forecast.png)
-v.png)
+![EDA](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/eda-moving-averages.png?raw=true)
 
-## 2. Department Contribution Analysis
-![Department Analysis](department_contribution_analysis.png)
+### 4. Forecast Model Comparison
 
-## 3. Exploratory Data Analysis & Moving Averages
-![EDA and Moving Averages](eda-moving-averages.png)
+![Model Comparison](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/future_model_forecast.png?raw=true)
 
-## 4. Forecasting Model Comparison
-![Forecast Model Comparison](future_model_forecast.png)
+### 5. Model Validation
 
-## 5. Model Validation
-![Holdout Validation](holdout_validation.png)
+![Holdout Validation](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/holdout_validation.png?raw=true)
 
-## 6. Future Revenue Forecast
-![Future Revenue Forecast](future_forecast.png)
+### 6. Future Revenue Forecast
+
+![Future Forecast](https://github.com/Jediael3545/Healthcare_Sales_Forecast_Analysis/blob/main/future_forecast.png?raw=true)
+
