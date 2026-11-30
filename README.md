@@ -1,6 +1,6 @@
 # Healthcare Revenue Analysis & Sales Forecasting
 
-A collaborative data analytics project involving healthcare revenue analysis, exploratory data analysis, statistical forecasting, model evaluation and business insights using Excel.
+**A collaborative data analytics project involving healthcare revenue analysis, exploratory data analysis, statistical forecasting, model evaluation and business insights using Excel.**
 
 ---
 
@@ -72,21 +72,22 @@ The workbook contains monthly department-wise patient counts, doctor revenue and
 
 The project follows a structured analytical workflow:
 
-1. Data Organisation: Structured the monthly healthcare dataset and calculated relevant totals and growth measures.
-2. Exploratory Data Analysis: Examined revenue and patient-volume distributions, trends and patterns.
-3. Department Contribution Analysis: Evaluated the distribution of patient visits across departments.
-4. Moving Average Analysis: Applied 3-month and 6-month moving averages to examine smoothed revenue trends.
-5. Outlier Detection: Applied the 1.5 × IQR rule to identify unusually high or low monthly revenue observations.
-6. Year-on-Year Analysis: Compared corresponding monthly revenue figures between 2024 and 2025.
-7. Forecasting: Developed five alternative forecasting approaches.
-8. Model Evaluation: Compared model errors and performed chronological holdout validation.
-9. Future Projections: Generated six-month revenue forecasts and examined alternative forecasting scenarios.
+1. **Data Organisation:** Structured the monthly healthcare dataset and calculated relevant totals and growth measures.
+2. **Exploratory Data Analysis:** Examined revenue and patient-volume distributions, trends and patterns.
+3. **Department Contribution Analysis:** Evaluated the distribution of patient visits across departments.
+4. **Moving Average Analysis:** Applied 3-month and 6-month moving averages to examine smoothed revenue trends.
+5. **Outlier Detection:** Applied the 1.5 × IQR rule to identify unusually high or low monthly revenue observations.
+6. **Year-on-Year Analysis:** Compared corresponding monthly revenue figures between 2024 and 2025.
+7. **Forecasting:** Developed five alternative forecasting approaches.
+8. **Model Evaluation:** Compared model errors and performed chronological holdout validation.
+9. **Future Projections:** Generated six-month revenue forecasts and examined alternative forecasting scenarios.
 
 ## 6. Forecasting Models
 
 Five forecasting approaches were evaluated:
 
 | Model | Description |
+|---|---|
 | Naive Forecasting | Uses the previous month's actual revenue as the next forecast |
 | Linear Regression | Models revenue using a linear time trend |
 | Polynomial Regression | Captures a curved time trend |
@@ -98,6 +99,7 @@ Five forecasting approaches were evaluated:
 The models were first compared over a common evaluation window of February 2024–December 2025.
 
 | Forecasting Model | MAE (₹) | MAPE (%) | RMSE (₹) |
+|---|---:|---:|---:|
 | Naive Baseline | 8,250 | 21.03 | 9,530 |
 | Linear Regression | 5,968 | 14.73 | 7,513 |
 | Polynomial Regression | 5,200 | 13.31 | 6,928 |
@@ -145,6 +147,7 @@ These figures describe patient contribution and growth, not departmental revenue
 A six-month revenue forecast was generated for January–June 2026 using Polynomial Regression.
 
 | Month | Forecast Net Revenue |
+|---|---:|
 | January 2026 | ₹41,051 |
 | February 2026 | ₹39,741 |
 | March 2026 | ₹38,263 |
@@ -194,9 +197,9 @@ Healthcare_Sales_Forecast_Analysis/
 
 ## 12. Project Contributors
 
-*Angela David
+**Angela David**
 
-*Jediael Joy Pradhan
+**Jediael Joy Pradhan**
 
 This project was developed collaboratively, combining data organisation, statistical analysis, forecasting, visualisation and business interpretation.
 
@@ -210,7 +213,13 @@ The work highlights the importance of using statistical evidence, evaluating pre
 
 ---
 
-*Project Category: Data Analytics | Business Analytics | Statistical Forecasting
+**Project Category:** Data Analytics | Business Analytics | Statistical Forecasting
+
+**Tools:** Excel / WPS Office
+
+**Analysis Period:** January 2024 – December 2025
+
+**Forecast Horizon:** January 2026 – June 2026
 
 *Tools: Excel / WPS Office
 
